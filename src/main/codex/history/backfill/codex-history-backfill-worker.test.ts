@@ -392,7 +392,7 @@ describe('codex history backfill heavy worker', () => {
                 progress: { recentDates: [], truncated: false },
                 resumed: false,
                 retainPendingScanDates: false,
-                hasLegacyAudit: false
+                legacyTargetsSettled: false
               },
               discoveredInternalThreadIds: []
             })

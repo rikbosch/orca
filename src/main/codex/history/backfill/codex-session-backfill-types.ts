@@ -38,7 +38,7 @@ export type CodexSessionBackfillMarkerCommit = {
   resumed: boolean
   scanFrom?: CodexSessionBackfillDate
   retainPendingScanDates: boolean
-  hasLegacyAudit: boolean
+  legacyTargetsSettled: boolean
 }
 
 export type CodexSessionBackfillOptions = CodexSessionBridgeIncrementalOptions & {

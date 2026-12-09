@@ -274,7 +274,7 @@ export async function runCodexSessionBackfillAndHealInWorker(
     )
     if (
       wrote &&
-      commit.hasLegacyAudit &&
+      commit.legacyTargetsSettled &&
       commit.coverage === 'full' &&
       !commit.progress.truncated
     ) {

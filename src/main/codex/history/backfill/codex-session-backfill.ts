@@ -184,7 +184,7 @@ export async function runCodexSessionBackfillAndHealPass(
       resumed: !!scanPlan.scanCursor,
       scanFrom: scanPlan.scanFrom,
       retainPendingScanDates: options.retainPendingScanDates === true,
-      hasLegacyAudit: legacyTargetsSettled
+      legacyTargetsSettled
     } as const
     if (options.onMarkerCommitReady) {
       options.onMarkerCommitReady(commit)
